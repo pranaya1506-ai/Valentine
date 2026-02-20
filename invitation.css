@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    background-color: crimson;
+    font-family: Arial, sans-serif;
+}
+
+/* Center everything */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Top card */
+.card {
+    background-color: pink;
+    padding: 40px 50px;
+    width: 260px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    
+}
+.card h2 {
+    text-overflow: ellipsis;
+    text-decoration-color:black;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Form */
+form {
+    text-align: center;
+    color: white;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="tel"],
+input[type="submit"] {
+    padding: 8px;
+    width: 260px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+/* Partner question */
+.partner-question {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* Radio buttons layout */
+.radio-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;   /* space between Yes and No */
+    margin-top: 10px;
+}
+
+/* Radio + text together */
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;   /* space between ○ and text */
+    font-size: 22px;
+    cursor: pointer;
+}
+textarea{
+      padding: 8px;
+    width: 260px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+/* Remove default radio spacing */
+input[type="radio"] {
+    margin: 0;
+}
+
+
